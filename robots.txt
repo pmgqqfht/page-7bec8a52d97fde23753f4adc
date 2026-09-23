@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ejxqcft.cn/sitemap.xml
